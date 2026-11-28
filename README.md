@@ -1,13 +1,3 @@
 # Python Agriculture MX 
 
-Este proyecto esta enfocado en el uso de Pythonyy inteligencia artificial para aplicaciones en agriculutura o ganaderia. 
-
-#Tecnologias usadas
-
--Python
--Numpy 
--OpenCV
--Raspberry
-
-#Objetivo
-Desarrollar soluciones tecnologicas con IA de bajo costo para monitereo y toma de decisiones en el campo agricola en México
+YOLO model that detects three corn leaf diseases with 97% accuracy, served through a FastAPI API with Docker. Award for best user experience at MICAI 2026.
